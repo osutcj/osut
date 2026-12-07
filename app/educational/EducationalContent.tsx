@@ -7,7 +7,7 @@ import { Post } from "@/lib/posts";
 
 const DOCUMENTS = [
     { title: "CARTA", icon: "fas fa-book", downloadLink: "/assets/pdf/carta.pdf" },
-    { title: "ECTS", icon: "fas fa-graduation-cap", downloadLink: "/assets/pdf/ects.pdf" },
+    { title: "ECTS", icon: "fas fa-graduation-cap", downloadLink: "/assets/pdf/Regulament_ECTS_2026-2027.pdf" },
     { title: "BURSE", icon: "fas fa-money-bill", downloadLink: "/assets/pdf/burse.pdf" },
     { title: "TAXE", icon: "fas fa-file-invoice-dollar", downloadLink: "/assets/pdf/Taxele_pentru_anul_universitar_2026-2027-1.pdf" },
     { title: "CĂMINE & CANTINE", icon: "fas fa-building", downloadLink: "/assets/pdf/caminecantine.pdf" },
